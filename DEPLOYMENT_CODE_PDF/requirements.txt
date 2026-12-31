@@ -1,0 +1,10 @@
+torch
+torchvision
+streamlit
+opencv-python
+numpy
+Pillow
+matplotlib
+psutil
+codecarbon
+requests
